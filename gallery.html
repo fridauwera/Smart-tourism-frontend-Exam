@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Visit Rwanda Pro</title>
+  <meta name="description" content="Browse Rwanda gallery images and replace the placeholder files with your own photos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/font-awesome.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    body { background: #f7faf7; }
+    .gallery-hero { padding: 100px 0 60px; background: linear-gradient(180deg, rgba(10,35,24,0.92), rgba(23,71,47,0.80)), url('https://images.unsplash.com/photo-1526481280690-8d40f11d6a30?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat; color: #fff; position: relative; }
+    .gallery-hero::after { content: ''; position: absolute; inset: 0; background: rgba(10,35,24,0.38); }
+    .gallery-hero .container { position: relative; z-index: 1; }
+    .gallery-hero h1 { margin: 0 0 14px; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.02; }
+    .gallery-hero p { max-width: 720px; color: rgba(255,255,255,0.92); font-size: 1rem; margin-bottom: 28px; }
+    .gallery-hero .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 36px; }
+    .gallery-item { position: relative; overflow: hidden; border-radius: 20px; min-height: 340px; box-shadow: 0 22px 50px rgba(12, 35, 22, 0.16); }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+    .gallery-item:hover img { transform: scale(1.08); }
+    .gallery-item .card-body { position: absolute; left: 0; right: 0; bottom: 0; padding: 24px; background: linear-gradient(180deg, transparent 0%, rgba(10, 20, 16, 0.92) 100%); color: #fff; }
+    .gallery-item .category { display: inline-flex; align-items: center; gap: 8px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; }
+    .gallery-item .title { margin: 0; font-size: 1.1rem; font-weight: 700; line-height: 1.2; }
+    .gallery-item .subtitle { margin: 8px 0 0; color: rgba(255,255,255,0.85); font-size: 0.95rem; line-height: 1.5; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 36px; }
+    .filter-btn { border: 1px solid rgba(255,255,255,0.18); background: rgba(255,255,255,0.08); color: #fff; padding: 12px 24px; border-radius: 999px; cursor: pointer; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; transition: all 0.25s ease; }
+    .filter-btn.active, .filter-btn:hover { background: var(--gold); color: var(--green-dark); border-color: transparent; }
+    .page-note { margin: 32px auto 0; max-width: 900px; color: var(--text-mid); font-size: 0.95rem; line-height: 1.75; }
+    @media(max-width: 800px) { .gallery-hero { padding: 80px 0 45px; } }
+    @media(max-width: 560px) { .gallery-hero h1 { font-size: 2.6rem; } .gallery-item { min-height: 260px; } }
+  </style>
+</head>
+<body>
+
+  <div class="greeting-bar"><p id="dynamic-greeting">Welcome to Visit Rwanda Pro</p></div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fa fa-moon"></i></button>
+      <a href="contact.html" class="btn btn-primary" style="padding:8px 18px;font-size:0.8rem;">Book Now</a>
+      <button class="hamburger" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="destinations.html">Destinations</a>
+    <a href="packages.html">Packages</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+  </div>
+  <section class="gallery-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Gallery</p>
+      <h1>Beautiful Rwanda Gallery</h1>
+      <p>Organized for your easy image updates. Replace the placeholder image paths below with your own local photos in the <code>images/</code> folder.</p>
+      <div class="hero-actions">
+        <a href="gallery.html" class="btn btn-primary">View Gallery</a>
+        <a href="contact.html" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+        <button class="filter-btn" data-filter="landscape">Landscape</button>
+        <button class="filter-btn" data-filter="culture">Culture</button>
+        <button class="filter-btn" data-filter="city">Kigali</button>
+      </div>
+      <div class="gallery-grid">
+        <article class="gallery-item" data-category="wildlife" data-title="Mountain Gorillas">
+          <img src="images/gorilla.jpg" alt="Mountain gorillas" loading="lazy" />
+          <div class="card-body">
+            <div class="category"><i class="fa fa-paw"></i> Wildlife</div>
+            <h3 class="title">Mountain Gorillas</h3>
+            <p class="subtitle">A signature Rwanda wildlife experience.</p>
+          </div>
+        </article>
+        <article class="gallery-item" data-category="landscape" data-title="Volcano Sunset">
+          <img src="images/volc.jpg" alt="Volcano sunset" loading="lazy" />
+          <div class="card-body">
+            <div class="category"><i class="fa fa-mountain"></i> Landscape</div>
+            <h3 class="title">Volcano Sunset</h3>
+            <p class="subtitle">Dramatic skies over the Virunga range.</p>
+          </div>
+        </article>
+        <article class="gallery-item" data-category="city" data-title="Kigali Nightlife">
+          <img src="images/kigali ngt.jpg" alt="Kigali skyline at night" loading="lazy" />
+          <div class="card-body">
+            <div class="category"><i class="fa fa-city"></i> Kigali</div>
+            <h3 class="title">Kigali Nightlife</h3>
+            <p class="subtitle">Modern city lights and vibrant culture.</p>
+          </div>
+        </article>
+        <article class="gallery-item" data-category="wildlife" data-title="Akagera Safari">
+          <img src="images/akagr safr.jpg" alt="Safari in Akagera" loading="lazy" />
+          <div class="card-body">
+            <div class="category"><i class="fa fa-binoculars"></i> Wildlife</div>
+            <h3 class="title">Akagera Safari</h3>
+            <p class="subtitle">The best of Rwanda's Big Five safaris.</p>
+          </div>
+        </article>
+        <article class="gallery-item" data-category="landscape" data-title="Lake Kivu Shore">
+          <img src="images/lake.jpg" alt="Lake Kivu shore" loading="lazy" />
+          <div class="card-body">
+            <div class="category"><i class="fa fa-water"></i> Landscape</div>
+            <h3 class="title">Lake Kivu Shore</h3>
+            <p class="subtitle">Peaceful waters and waterfront escape.</p>
+          </div>
+        </article>
+        <article class="gallery-item" data-category="culture" data-title="Traditional Dance">
+          <img src="images/trd p.jpg" alt="Traditional Rwandan dance" loading="lazy" />
+          <div class="card-body">
+            <div class="category"><i class="fa fa-theater-masks"></i> Culture</div>
+            <h3 class="title">Traditional Dance</h3>
+            <p class="subtitle">Rwanda's cultural celebration and rhythm.</p>
+          </div>
+        </article>
+      </div>
+      <p class="page-note">Tip: replace <code>images/gallery-1.jpg</code> through <code>images/gallery-6.jpg</code> with your own files. Keep the filenames consistent to preserve the layout.</p>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <p>Your premium gateway to Rwanda's extraordinary landscapes, wildlife, and culture.</p>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links">
+        <li><a href="index.html">Home</a></li><li><a href="destinations.html">Destinations</a></li>
+        <li><a href="packages.html">Packages</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><div style="font-size:0.88rem;line-height:2;"><p><i class="fa fa-phone" style="color:var(--gold);width:20px;"></i> +250 794875134</p><p><i class="fa fa-envelope" style="color:var(--gold);width:20px;"></i> info@visitrwanda.rw</p></div></div>
+      <div class="footer-col"><h4>Follow Us</h4><div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 <span>Visit Rwanda </span>. All rights reserved.</p></div>
+  </footer>
+  <button id="back-to-top">↑</button>
+  <div id="notification" class="notification" role="alert"></div>
+  <script src="js/script.js"></script>
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+        const filter = button.dataset.filter;
+        galleryItems.forEach(item => {
+          item.style.display = filter === 'all' || item.dataset.category === filter ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

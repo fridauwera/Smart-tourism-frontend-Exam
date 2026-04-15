@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations — Visit Rwanda </title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/font-awesome.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+
+<div class="greeting-bar"><p id="dynamic-greeting">Welcome to Visit Rwanda </p></div>
+
+<nav>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+    <li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Packages</a></li>
+    <li><a href="gallery.html">Gallery</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fa fa-moon"></i></button>
+    <a href="contact.html" class="btn btn-primary" style="padding:8px 18px;font-size:0.8rem;">Book Now</a>
+    <button class="hamburger" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="destinations.html">Destinations</a>
+  <a href="packages.html">Packages</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+</div>
+
+<section class="page-hero">
+  <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Destinations</p>
+  <h1>Explore Rwanda's Wonders</h1>
+  <p>Filter by region or activity to find your perfect Rwanda experience</p>
+</section>
+
+<!-- FILTER + DESTINATIONS -->
+<section class="section">
+  <div class="container">
+
+    <!-- FILTER BAR -->
+    <div class="fade-in">
+      <p style="font-weight:700;font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-light);margin-bottom:12px;">Filter by Region</p>
+      <div class="filter-bar" id="region-filter">
+        <button class="filter-btn active" data-filter="all">All Regions</button>
+        <button class="filter-btn" data-filter="north"><i class="fa fa-mountain"></i> North</button>
+        <button class="filter-btn" data-filter="south"><i class="fa fa-tree"></i> South</button>
+        <button class="filter-btn" data-filter="east"><i class="fa fa-paw"></i> East</button>
+        <button class="filter-btn" data-filter="west"><i class="fa fa-water"></i> West</button>
+        <button class="filter-btn" data-filter="central"><i class="fa fa-city"></i> Central (Kigali)</button>
+      </div>
+      <p style="font-weight:700;font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-light);margin-bottom:12px;margin-top:18px;">Filter by Activity</p>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Activities</button>
+        <button class="filter-btn" data-filter="gorilla"><i class="fa fa-paw"></i> Gorilla Trekking</button>
+        <button class="filter-btn" data-filter="safari"><i class="fa fa-binoculars"></i> Safari</button>
+        <button class="filter-btn" data-filter="hiking"><i class="fa fa-mountain"></i> Hiking</button>
+        <button class="filter-btn" data-filter="culture"><i class="fa fa-theater-masks"></i> Culture</button>
+        <button class="filter-btn" data-filter="chimpanzee"><i class="fa fa-leaf"></i> Chimpanzees</button>
+        <button class="filter-btn" data-filter="birdwatching"><i class="fa fa-eye"></i> Birdwatching</button>
+      </div>
+    </div>
+
+    <!-- DESTINATION CARDS -->
+    <div class="cards-grid" style="margin-top:40px;" id="dest-grid">
+
+      <!-- 1. Volcanoes NP -->
+      <div class="card dest-card fade-in" data-region="north" data-activity="gorilla hiking" style="cursor:pointer;"
+        data-modal="1" data-title="Volcanoes National Park"
+        data-desc="Rwanda's crown jewel, Volcanoes National Park protects five of the eight Virunga volcanoes and is home to the endangered mountain gorilla. Gorilla trekking permits allow one hour with a habituated gorilla family — an experience often described as the most powerful wildlife encounter on Earth."
+        data-tags="Gorilla Trekking, Hiking, Volcanoes, North Rwanda">
+        <div class="card-img">
+          <img src="images/volcanoes.jpg" alt="Volcanoes National Park" loading="lazy" />
+          <span class="card-badge">North</span>
+        </div>
+        <div class="card-body">
+          <h3>Volcanoes National Park</h3>
+          <p>Trek through misty mountain forests to meet endangered mountain gorillas and hike the Virunga volcanoes.</p>
+          <div class="card-meta">
+            <span><i class="fa fa-star" style="color:var(--gold)"></i> 4.9</span>
+            <span><i class="fa fa-clock"></i> 1–5 days</span>
+            <span><i class="fa fa-tag"></i> $1,500/permit</span>
+          </div>
+          <button class="btn btn-green" style="margin-top:14px;width:100%;justify-content:center;" onclick="event.stopPropagation();" data-modal="1" data-title="Volcanoes National Park" data-desc="Rwanda's crown jewel, Volcanoes National Park protects five of the eight Virunga volcanoes." data-tags="Gorilla Trekking, Hiking, North Rwanda">Explore <i class="fa fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- 2. Nyungwe -->
+      <div class="card dest-card fade-in" data-region="south" data-activity="chimpanzee hiking birdwatching" style="cursor:pointer;"
+        data-modal="1" data-title="Nyungwe Forest National Park"
+        data-desc="Nyungwe is one of Africa's most ancient and biodiverse rainforests, covering 1,019 km². Home to 13 primate species including chimpanzees and colobus monkeys. The famous 160m canopy walkway offers breathtaking views over the forest canopy."
+        data-tags="Chimpanzees, Canopy Walk, Birdwatching, South Rwanda">
+        <div class="card-img">
+          <img src="images/nyungwe.jpg" alt="Nyungwe Forest National Park" loading="lazy" />
+          <span class="card-badge">South</span>
+        </div>
+        <div class="card-body">
+          <h3>Nyungwe Forest National Park</h3>
+          <p>Walk Africa's most spectacular canopy bridge above one of the continent's oldest and most biodiverse rainforests.</p>
+          <div class="card-meta">
+            <span><i class="fa fa-star" style="color:var(--gold)"></i> 4.8</span>
+            <span><i class="fa fa-clock"></i> 2–4 days</span>
+            <span><i class="fa fa-tag"></i> From $60/entry</span>
+          </div>
+          <button class="btn btn-green" style="margin-top:14px;width:100%;justify-content:center;">Explore <i class="fa fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- 3. Akagera -->
+      <div class="card dest-card fade-in" data-region="east" data-activity="safari birdwatching" style="cursor:pointer;"
+        data-modal="1" data-title="Akagera National Park"
+        data-desc="Rwanda's only savannah park covers 1,122 km² of grassy plains, woodland, swamps, and a chain of lakes. Following major conservation efforts, Akagera is now one of East Africa's most successful Big Five destinations with lions, elephants, rhinos, buffalos, and leopards."
+        data-tags="Big Five, Safari, Game Drive, East Rwanda">
+        <div class="card-img">
+          <img src="images/akagera nt.jpg" alt="Akagera National Park" loading="lazy" />
+          <span class="card-badge">East</span>
+        </div>
+        <div class="card-body">
+          <h3>Akagera National Park</h3>
+          <p>East Africa's most accessible Big Five safari — lions, elephants, rhinos, buffalos, and leopards await.</p>
+          <div class="card-meta">
+            <span><i class="fa fa-star" style="color:var(--gold)"></i> 4.9</span>
+            <span><i class="fa fa-clock"></i> 2–3 days</span>
+            <span><i class="fa fa-tag"></i> From $40/day</span>
+          </div>
+          <button class="btn btn-green" style="margin-top:14px;width:100%;justify-content:center;">Explore <i class="fa fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- 4. Lake Kivu -->
+      <div class="card dest-card fade-in" data-region="west" data-activity="hiking culture" style="cursor:pointer;"
+        data-modal="1" data-title="Lake Kivu"
+        data-desc="Stretching 90km along Rwanda's western border, Lake Kivu is Africa's 8th largest lake and one of the world's most beautiful. Its turquoise waters, island archipelagos, and lakeside towns like Gisenyi and Kibuye offer Rwanda's most relaxed and scenic retreat."
+        data-tags="Lake, Relaxation, West Rwanda, Islands">
+        <div class="card-img">
+          <img src="images/lake kivu es.jpg" alt="Lake Kivu" loading="lazy" />
+          <span class="card-badge">West</span>
+        </div>
+        <div class="card-body">
+          <h3>Lake Kivu</h3>
+          <p>Rwanda's Riviera — a stunning 90km lake with island resorts, crystal waters, and dramatic hillside views.</p>
+          <div class="card-meta">
+            <span><i class="fa fa-star" style="color:var(--gold)"></i> 4.7</span>
+            <span><i class="fa fa-clock"></i> 2–4 days</span>
+            <span><i class="fa fa-tag"></i> From $80/night</span>
+          </div>
+          <button class="btn btn-green" style="margin-top:14px;width:100%;justify-content:center;">Explore <i class="fa fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- 5. Kigali -->
+      <div class="card dest-card fade-in" data-region="central" data-activity="culture" style="cursor:pointer;"
+        data-modal="1" data-title="Kigali — Africa's Cleanest City"
+        data-desc="Kigali is Africa's most remarkable capital — consistently clean, safe, modern, and vibrant. Visit the moving Kigali Genocide Memorial, explore the Kimironko market, feast in world-class restaurants, and discover a city that embodies Rwanda's extraordinary resilience and progress."
+        data-tags="Culture, History, Urban, Central Rwanda">
+        <div class="card-img">
+          <img src="images/kigali city.jpg" alt="Kigali City" loading="lazy" />
+          <span class="card-badge">Central</span>
+        </div>
+        <div class="card-body">
+          <h3>Kigali City</h3>
+          <p>Africa's cleanest, safest, and most vibrant capital — a must-visit blend of history, culture, and modernity.</p>
+          <div class="card-meta">
+            <span><i class="fa fa-star" style="color:var(--gold)"></i> 4.8</span>
+            <span><i class="fa fa-clock"></i> 1–3 days</span>
+            <span><i class="fa fa-tag"></i> City tours from $50</span>
+          </div>
+          <button class="btn btn-green" style="margin-top:14px;width:100%;justify-content:center;">Explore <i class="fa fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- 6. Gishwati-Mukura -->
+      <div class="card dest-card fade-in" data-region="north west" data-activity="chimpanzee hiking birdwatching" style="cursor:pointer;"
+        data-modal="1" data-title="Gishwati-Mukura National Park"
+        data-desc="Rwanda's newest national park, Gishwati-Mukura is a conservation success story — forests that were almost completely destroyed are being restored. Today it harbours chimpanzees, golden monkeys, and over 232 bird species in a landscape of remarkable comeback."
+        data-tags="Chimpanzees, Forest, Conservation, Northwest Rwanda">
+        <div class="card-img">
+          <img src="images/gishwati mukura.jpg" alt="Gishwati-Mukura National Park" loading="lazy" />
+          <span class="card-badge">Northwest</span>
+        </div>
+        <div class="card-body">
+          <h3>Gishwati-Mukura National Park</h3>
+          <p>Rwanda's newest and most inspiring park — a conservation miracle with chimpanzees and golden monkeys.</p>
+          <div class="card-meta">
+            <span><i class="fa fa-star" style="color:var(--gold)"></i> 4.6</span>
+            <span><i class="fa fa-clock"></i> 1–2 days</span>
+            <span><i class="fa fa-tag"></i> From $50/entry</span>
+          </div>
+          <button class="btn btn-green" style="margin-top:14px;width:100%;justify-content:center;">Explore <i class="fa fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATION MODAL -->
+<div class="modal-overlay" id="dest-modal" role="dialog" aria-modal="true">
+  <div class="modal-wrapper">
+    <div class="modal">
+      <div class="modal-img" style="background:linear-gradient(135deg,var(--green-dark),var(--green-mid));height:200px;display:flex;align-items:center;justify-content:center;font-size:5rem;"></div>
+      <div class="modal-body">
+        <h2></h2>
+        <div class="modal-tags"></div>
+        <p class="modal-desc"></p>
+        <a href="contact.html" class="btn btn-green" style="margin-top:20px;display:inline-flex;"><i class="fa fa-calendar"></i> Book This Experience</a>
+      </div>
+    </div>
+    <button class="modal-close">✕</button>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <p>Your premium gateway to Rwanda's extraordinary landscapes, wildlife, and culture.</p>
+    </div>
+    <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Packages</a></li>
+      <li><a href="contact.html">Contact / Book</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><div style="font-size:0.88rem;line-height:2;">
+      <p><i class="fa fa-phone" style="color:var(--gold);width:20px;"></i> +250 794875134</p>
+      <p><i class="fa fa-envelope" style="color:var(--gold);width:20px;"></i> info@visitrwanda.rw</p></div></div>
+    <div class="footer-col"><h4>Follow Us</h4>
+      <div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div></div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2025 <span>Visit Rwanda </span>. All rights reserved.</p></div>
+</footer>
+
+<button id="back-to-top">↑</button>
+<div id="notification" class="notification" role="alert"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

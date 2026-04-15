@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Smart Tourism </title>
+  <meta name="description" content="Discover the Land of a Thousand Hills. Rwanda's finest destinations, tours, and experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/font-awesome.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    /* Hero placeholder gradients (no actual images required) */
+    .slide-bg { 
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transform: scale(1.05);
+      transition: transform 7s ease;
+    }
+    .slide.active .slide-bg { transform: scale(1); }
+    .dest-img-1 { background: linear-gradient(135deg, #1a3c2e, #52b788); }
+    .dest-img-2 { background: linear-gradient(135deg, #2c5f2e, #97bc62); }
+    .dest-img-3 { background: linear-gradient(135deg, #3a1c6c, #7b5ea7); }
+    .dest-img-4 { background: linear-gradient(135deg, #c05c1e, #e8a87c); }
+    .card-img-placeholder {
+      width: 100%; height: 100%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3.5rem;
+    }
+  </style>
+</head>
+<body>
+
+
+
+<!-- GREETING BAR -->
+<div class="greeting-bar">
+  <p id="dynamic-greeting">Welcome to Visit Rwanda </p>
+</div>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Main navigation">
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="packages.html">Packages</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fa fa-moon"></i></button>
+    <a href="contact.html" class="btn btn-primary" style="padding:8px 18px;font-size:0.8rem;">Book Now</a>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="packages.html">Packages</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="blog.html">Blog</a>
+  <a href="contact.html">Contact / Book</a>
+</div>
+
+<!-- HERO SLIDER -->
+<section class="hero" aria-label="Hero slider">
+  <div class="slide active">
+    <img class="slide-bg" src="images/land of 1000.jpg" alt="Gorilla trekking in Volcanoes National Park" loading="lazy">
+    <div class="slide-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Gorilla Trekking Capital</span>
+      <h1>Discover the <br>Land of a Thousand Hills</h1>
+      <p>Where lush volcanoes, rare wildlife, and vibrant culture converge in the heart of Africa.</p>
+      <div class="hero-btns">
+        <a href="destinations.html" class="btn btn-primary"><i class="fa fa-map-marker-alt"></i> Explore Destinations</a>
+        <a href="packages.html" class="btn btn-outline"><i class="fa fa-suitcase"></i> View Packages</a>
+      </div>
+    </div>
+  </div>
+  <div class="slide">
+    <img class="slide-bg" src="images/forest nyungwe.jpg" alt="Nyungwe Forest canopy walk in Rwanda" loading="lazy">
+    <div class="slide-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Africa's Green Paradise</span>
+      <h1>Nyungwe Forest — <br>Ancient &amp; Untouched</h1>
+      <p>Trek through one of Africa's oldest rainforests, home to chimpanzees and 310+ bird species.</p>
+      <div class="hero-btns">
+        <a href="destinations.html" class="btn btn-primary"><i class="fa fa-tree"></i> Explore Forest</a>
+        <a href="contact.html" class="btn btn-outline"><i class="fa fa-calendar"></i> Book a Trek</a>
+      </div>
+    </div>
+  </div>
+  <div class="slide">
+    <img class="slide-bg" src="images/wild akagera.jpg" alt="Safari wildlife in Akagera National Park" loading="lazy">
+    <div class="slide-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Big Five Safari</span>
+      <h1>Akagera — Rwanda's <br>Wild Heart</h1>
+      <p>Experience the thrill of East Africa's only Big Five safari park, fully restored and thriving.</p>
+      <div class="hero-btns">
+        <a href="destinations.html" class="btn btn-primary"><i class="fa fa-binoculars"></i> Safari Awaits</a>
+        <a href="packages.html" class="btn btn-outline"><i class="fa fa-star"></i> Premium Packages</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slider Controls -->
+  <button class="slide-nav slide-prev" aria-label="Previous slide">&#8592;</button>
+  <button class="slide-nav slide-next" aria-label="Next slide">&#8594;</button>
+  <div class="slider-dots">
+    <button class="dot active" aria-label="Slide 1"></button>
+    <button class="dot" aria-label="Slide 2"></button>
+    <button class="dot" aria-label="Slide 3"></button>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section class="stats-bar">
+  <div class="stats-grid">
+    <div class="stat fade-in">
+      <h3>1,000+</h3><p>Unique Destinations</p>
+    </div>
+    <div class="stat fade-in" style="transition-delay:0.1s">
+      <h3>500+</h3><p>Mountain Gorillas</p>
+    </div>
+    <div class="stat fade-in" style="transition-delay:0.2s">
+      <h3>30+</h3><p>Tour Packages</p>
+    </div>
+    <div class="stat fade-in" style="transition-delay:0.3s">
+      <h3>98%</h3><p>Guest Satisfaction</p>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+      <div class="fade-in-left">
+        <div class="section-header" style="text-align:left;margin-bottom:24px;">
+          <p class="eyebrow">About Rwanda</p>
+          <h2>The Land of a Thousand Hills</h2>
+        </div>
+        <p style="color:var(--text-mid);line-height:1.8;margin-bottom:18px;">
+          Rwanda is one of Africa's most remarkable stories — a country that transformed itself into a beacon of conservation, culture, and sustainable tourism. Nestled in the heart of the continent, it offers breathtaking landscapes, extraordinary wildlife, and the warmest hospitality.
+        </p
+        <p style="color:var(--text-mid);line-height:1.8;margin-bottom:24px;">
+          From the misty peaks of Volcanoes National Park to the tranquil shores of Lake Kivu, every corner of Rwanda is an invitation to explore, connect, and be amazed.
+        </p>
+        <a href="about.html" class="btn btn-green"><i class="fa fa-arrow-right"></i> Learn More About Rwanda</a>
+      </div>
+      <div class="fade-in-right" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+        <div style="background:linear-gradient(135deg,var(--green-mid),var(--green-light));border-radius:16px;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white;text-align:center;padding:20px;">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCVEpePDIE_8S1KhzbxgYE4ojwDo_k-36DPg&s" alt="">
+          <strong style="font-family:'Playfair Display',serif;font-size:1.1rem;">Mountain Gorillas</strong>
+          <span style="font-size:0.82rem;opacity:0.8;margin-top:4px;">~1/3 of world population</span>
+        </div>
+        <div style="background:linear-gradient(135deg,#d4a017,#f0c040);border-radius:16px;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--green-dark);text-align:center;padding:20px;margin-top:24px;">
+          <div style="font-size:2.5rem;margin-bottom:8px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsgK_Hp1LSQFx0sbSrdcn4bbIQyFQwWq6RZg&s" alt=""></div>
+          <strong style="font-family:'Playfair Display',serif;font-size:1.1rem;">Nyungwe Forest</strong>
+          <span style="font-size:0.82rem;opacity:0.75;margin-top:4px;">One of Africa's oldest</span>
+        </div>
+        <div style="background:linear-gradient(135deg,#1a3c2e,#2d6a4f);border-radius:16px;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white;text-align:center;padding:20px;margin-top:-20px;">
+          <div style="font-size:2.5rem;margin-bottom:8px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt5jS_dpaaIewmOQVwyG35PGEmWMdnXbXx6A&s" alt=""></div>
+          <strong style="font-family:'Playfair Display',serif;font-size:1.1rem;">Akagera Safari</strong>
+          <span style="font-size:0.82rem;opacity:0.8;margin-top:4px;">Big Five paradise</span>
+        </div>
+        <div style="background:linear-gradient(135deg,#0077b6,#90e0ef);border-radius:16px;height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white;text-align:center;padding:20px;">
+          <div style="font-size:2.5rem;margin-bottom:8px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB6DWPv4mBPtUDDoySr2n0KxKqzPjys6Ctqw&s" alt=""></div>
+          <strong style="font-family:'Playfair Display',serif;font-size:1.1rem;">Lake Kivu</strong>
+          <span style="font-size:0.82rem;opacity:0.8;margin-top:4px;">Rwanda's Riviera</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED DESTINATIONS -->
+<section class="section" style="background:linear-gradient(to bottom,var(--cream),rgba(82,183,136,0.06));">
+  <div class="container">
+    <div class="section-header fade-in">
+      <p class="eyebrow">Must-Visit Places</p>
+      <h2>Featured Destinations</h2>
+      <p>From volcanic peaks to ancient forests, discover Rwanda's most spectacular natural wonders.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card fade-in"
+        data-modal="1"
+        data-title="Volcanoes National Park"
+        data-desc="Home to the endangered mountain gorillas, Volcanoes National Park is Rwanda's crown jewel. The park encompasses five of the eight volcanoes in the Virunga Mountains, offering spectacular trekking experiences and the unforgettable encounter with gorilla families in their natural habitat."
+        data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS17N5HBfZy4CpTUlQcPG8KO3KdvpGLEmOllw&s"
+        data-tags="North Rwanda, Gorilla Trekking, Hiking, UNESCO Heritage"
+        style="cursor:pointer;">
+        <div class="card-img">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS17N5HBfZy4CpTUlQcPG8KO3KdvpGLEmOllw&s" alt="Volcanoes National Park">
+          <span class="card-badge">North</span>
+        </div>
+        <div class="card-body">
+          <h3>Volcanoes National Park</h3>
+          <p>Trek through misty mountain forests to encounter endangered mountain gorillas in their natural habitat.</p>
+          <div class="card-meta">
+            <span><i class="fa fa-map-marker-alt"></i> Northern Province</span>
+            <span><i class="fa fa-star" style="color:var(--gold)"></i> 4.9 / 5</span>
+          </div>
+        </div>
+      </div>
+      <div class="card fade-in" style="transition-delay:0.1s;cursor:pointer;"
+        data-modal="1"
+        data-title="Nyungwe Forest"
+        data-desc="Nyungwe National Park is one of Africa's most biodiverse rainforests, home to 13 primate species including chimpanzees, colobus monkeys, and the rare L'Hoest's monkey. The famous Canopy Walk offers a thrilling bird's-eye view of this ancient forest."
+        data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe65FqCPJsnlBxN5pcfLWRZI9TyR6v9fS51Q&s"
+        data-tags="Southwest Rwanda, Chimpanzees, Canopy Walk, Birdwatching">
+        <div class="card-img">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe65FqCPJsnlBxN5pcfLWRZI9TyR6v9fS51Q&s" alt="Nyungwe Forest">
+          <span class="card-badge">Southwest</span>
+        </div>
+        <div class="card-body">
+          <h3>Nyungwe Forest</h3>
+          <p>Walk the canopy bridge above Africa's oldest rainforest, home to chimpanzees and 310+ bird species.</p>
+          <div class="card-meta">
+            <span><i class="fa fa-map-marker-alt"></i> Southern Province</span>
+            <span><i class="fa fa-star" style="color:var(--gold)"></i> 4.8 / 5</span>
+          </div>
+        </div>
+      </div>
+      <div class="card fade-in" style="transition-delay:0.2s;cursor:pointer;"
+        data-modal="1"
+        data-title="Akagera National Park"
+        data-desc="Akagera National Park is East Africa's most accessible Big Five destination, boasting lions, elephants, buffalos, leopards, and rhinos. The park has undergone an extraordinary conservation revival and is now one of Africa's greatest wildlife success stories."
+        data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmtp3pN91llToCRXn5Jl0wXmlY1Uf6EdxLSQ&s"
+        data-tags="East Rwanda, Big Five, Safari, Lake Ihema">
+        <div class="card-img">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmtp3pN91llToCRXn5Jl0wXmlY1Uf6EdxLSQ&s" alt="Akagera National Park">
+          <span class="card-badge">East</span>
+        </div>
+        <div class="card-body">
+          <h3>Akagera National Park</h3>
+          <p>Rwanda's only savannah park offers classic Big Five game drives and spectacular lake scenery.</p>
+          <div class="card-meta">
+            <span><i class="fa fa-map-marker-alt"></i> Eastern Province</span>
+            <span><i class="fa fa-star" style="color:var(--gold)"></i> 4.9 / 5</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="destinations.html" class="btn btn-green">View All Destinations <i class="fa fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" style="background:var(--green-dark);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <p class="eyebrow" style="color:var(--gold-light);">Traveller Stories</p>
+      <h2 style="color:white;">What Our Guests Say</h2>
+    </div>
+    <div style="position:relative;">
+      <div class="testimonials-wrapper">
+        <div class="testimonials-track">
+          <div class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote" style="color:rgba(255,255,255,0.9);">
+              "The gorilla trekking experience was absolutely life-changing. Nothing prepares you for locking eyes with a mountain gorilla in the wild. Visit Rwanda Pro made it seamless and magical."
+            </p>
+            <div class="testimonial-author">
+              <div style="width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--green-light),var(--gold));margin:0 auto 12px;display:flex;align-items:center;justify-content:center;color:white;font-size:1.5rem;border:3px solid var(--gold);">S</div>
+              <strong style="color:white;">Sarah Mitchell</strong>
+              <span style="color:rgba(255,255,255,0.5);">Travel Blogger, United Kingdom</span>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote" style="color:rgba(255,255,255,0.9);">
+              "Rwanda exceeded every expectation. Clean cities, incredibly friendly people, and landscapes that took our breath away. The Akagera safari was world-class — we saw all of the Big Five in two days!"
+            </p>
+            <div class="testimonial-author">
+              <div style="width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#0077b6,#48cae4);margin:0 auto 12px;display:flex;align-items:center;justify-content:center;color:white;font-size:1.5rem;border:3px solid var(--gold);">J</div>
+              <strong style="color:white;">Jean-Pierre Moreau</strong>
+              <span style="color:rgba(255,255,255,0.5);">Wildlife Photographer, France</span>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote" style="color:rgba(255,255,255,0.9);">
+              "Nyungwe's canopy walk is something straight out of a dream. The Visit Rwanda Pro team arranged everything perfectly — private guides, eco-lodges, the full experience. Truly 5 stars."
+            </p>
+            <div class="testimonial-author">
+              <div style="width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#d4a017,#f0c040);margin:0 auto 12px;display:flex;align-items:center;justify-content:center;color:var(--green-dark);font-size:1.5rem;border:3px solid var(--gold);">A</div>
+              <strong style="color:white;">Amara Johnson</strong>
+              <span style="color:rgba(255,255,255,0.5);">Eco-Tourist, USA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:center;gap:14px;margin-top:28px;">
+        <button class="test-prev" style="background:rgba(255,255,255,0.1);border:none;color:white;width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:1.1rem;transition:background 0.3s;" onmouseover="this.style.background='var(--gold)';this.style.color='var(--green-dark)';" onmouseout="this.style.background='rgba(255,255,255,0.1)';this.style.color='white';">&#8592;</button>
+        <button class="test-next" style="background:rgba(255,255,255,0.1);border:none;color:white;width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:1.1rem;transition:background 0.3s;" onmouseover="this.style.background='var(--gold)';this.style.color='var(--green-dark)';" onmouseout="this.style.background='rgba(255,255,255,0.1)';this.style.color='white';">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="section" style="background:linear-gradient(135deg,var(--gold) 0%,var(--gold-light) 100%);text-align:center;">
+  <div class="container fade-in">
+    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);color:var(--green-dark);margin-bottom:14px;">Ready to Experience Rwanda?</h2>
+    <p style="color:var(--green-dark);opacity:0.8;max-width:500px;margin:0 auto 28px;line-height:1.7;">Plan your perfect Rwanda adventure today. Our expert guides are ready to craft an unforgettable journey for you.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-green">Book Your Trip Now</a>
+      <a href="packages.html" class="btn" style="border:2px solid var(--green-dark);color:var(--green-dark);background:transparent;">View Packages</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <p>Your premium gateway to Rwanda's extraordinary landscapes, wildlife, and culture. Crafting unforgettable African experiences since 2015.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="index.html"><i class="fa fa-chevron-right" style="font-size:0.7rem;margin-right:6px;"></i>Home</a></li>
+        <li><a href="about.html"><i class="fa fa-chevron-right" style="font-size:0.7rem;margin-right:6px;"></i>About Rwanda</a></li>
+        <li><a href="destinations.html"><i class="fa fa-chevron-right" style="font-size:0.7rem;margin-right:6px;"></i>Destinations</a></li>
+        <li><a href="packages.html"><i class="fa fa-chevron-right" style="font-size:0.7rem;margin-right:6px;"></i>Tour Packages</a></li>
+        <li><a href="gallery.html"><i class="fa fa-chevron-right" style="font-size:0.7rem;margin-right:6px;"></i>Gallery</a></li>
+        <li><a href="blog.html"><i class="fa fa-chevron-right" style="font-size:0.7rem;margin-right:6px;"></i>Travel Blog</a></li>
+        <li><a href="contact.html"><i class="fa fa-chevron-right" style="font-size:0.7rem;margin-right:6px;"></i>Contact / Book</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Top Destinations</h4>
+      <ul class="footer-links">
+        <li><a href="destinations.html">Volcanoes National Park</a></li>
+        <li><a href="destinations.html">Nyungwe Forest</a></li>
+        <li><a href="destinations.html">Akagera National Park</a></li>
+        <li><a href="destinations.html">Lake Kivu</a></li>
+        <li><a href="destinations.html">Kigali City</a></li>
+        <li><a href="destinations.html">Gishwati-Mukura</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <div style="font-size:0.88rem;line-height:2;">
+        <p><i class="fa fa-map-marker-alt" style="color:var(--gold);width:20px;"></i> KG 7 Ave, Kigali, Rwanda</p>
+        <p><i class="fa fa-phone" style="color:var(--gold);width:20px;"></i> +250 794875134</p>
+        <p><i class="fa fa-envelope" style="color:var(--gold);width:20px;"></i> info@visitrwanda.rw</p>
+        <p><i class="fa fa-clock" style="color:var(--gold);width:20px;"></i> Mon–Sat: 8am – 6pm</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 <span>Visit Rwanda </span>. All rights reserved. Designed with <span>♥</span> for Rwanda.</p>
+  </div>
+</footer>
+
+<!-- DESTINATION MODAL -->
+<div class="modal-overlay" id="dest-modal" role="dialog" aria-modal="true">
+  <div class="modal-wrapper">
+    <div class="modal">
+      <div class="modal-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS17N5HBfZy4CpTUlQcPG8KO3KdvpGLEmOllw&s" alt="Destination preview" /></div>
+      <div class="modal-body">
+        <h2></h2>
+        <div class="modal-tags"></div>
+        <p class="modal-desc"></p>
+        <a href="contact.html" class="btn btn-green" style="margin-top:20px;display:inline-flex;">
+          <i class="fa fa-calendar"></i> Book This Experience
+        </a>
+      </div>
+    </div>
+    <button class="modal-close" aria-label="Close modal">✕</button>
+  </div>
+</div>
+
+<!-- BACK TO TOP -->
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<!-- NOTIFICATION -->
+<div id="notification" class="notification" role="alert" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

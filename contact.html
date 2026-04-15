@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Book — Visit Rwanda </title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/font-awesome.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div class="greeting-bar"><p id="dynamic-greeting">Welcome to Visit Rwanda </p></div>
+
+<nav>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+    <li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Packages</a></li>
+    <li><a href="gallery.html">Gallery</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fa fa-moon"></i></button>
+    <a href="contact.html" class="btn btn-primary" style="padding:8px 18px;font-size:0.8rem;">Book Now</a>
+    <button class="hamburger" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="destinations.html">Destinations</a>
+  <a href="packages.html">Packages</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+</div>
+
+<section class="page-hero">
+  <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Contact</p>
+  <h1>Contact &amp; Book a Tour</h1>
+  <p>Our team is ready to craft your perfect Rwanda experience</p>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Contact Info -->
+      <div class="fade-in-left">
+        <div class="section-header" style="text-align:left;margin-bottom:32px;">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>We'd Love to Hear from You</h2>
+          <p>Whether you're ready to book or just dreaming about Rwanda, our expert team is here for you.</p>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-wrap"><i class="fa fa-map-marker-alt"></i></div>
+          <div>
+            <strong>Our Office</strong>
+            <p>KG 7 Avenue, Kigali Heights<br>Kigali, Rwanda</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon-wrap"><i class="fa fa-phone"></i></div>
+          <div>
+            <strong>Call or WhatsApp</strong>
+            <p>+250 794875143<br>+250 735801578</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon-wrap"><i class="fa fa-envelope"></i></div>
+          <div>
+            <strong>Email Us</strong>
+            <p>info@visitrwanda.rw<br>bookings@visitrwanda.rw</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon-wrap"><i class="fa fa-clock"></i></div>
+          <div>
+            <strong>Office Hours</strong>
+            <p>Monday – Saturday: 8:00am – 6:00pm<br>Sunday: 10:00am – 3:00pm</p>
+          </div>
+        </div>
+
+        <!-- Map Placeholder -->
+        <div class="map-placeholder">
+          <i class="fa fa-map"></i>
+          <strong style="font-size:1rem;">Kigali, Rwanda</strong>
+          <span style="font-size:0.82rem;">KG 7 Ave, Kigali Heights</span>
+          <span style="font-size:0.78rem;margin-top:6px;opacity:0.5;">📍 -1.9441, 30.0619</span>
+        </div>
+
+        <!-- Social -->
+        <div style="margin-top:24px;">
+          <p style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-light);margin-bottom:12px;">Follow Our Journey</p>
+          <div class="social-links" style="gap:10px;">
+            <a href="#" style="background:var(--green-dark);border-radius:50%;"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" style="background:var(--green-dark);border-radius:50%;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="background:var(--green-dark);border-radius:50%;"><i class="fab fa-twitter"></i></a>
+            <a href="#" style="background:var(--green-dark);border-radius:50%;"><i class="fab fa-youtube"></i></a>
+            <a href="#" style="background:var(--green-dark);border-radius:50%;"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Booking Form -->
+      <div class="fade-in-right">
+        <div style="background:var(--white);border-radius:16px;padding:36px;box-shadow:0 6px 30px var(--shadow);">
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;margin-bottom:8px;">Book Your Rwanda Adventure</h3>
+          <p style="color:var(--text-mid);font-size:0.9rem;margin-bottom:28px;">Fill out the form below and our team will respond within 24 hours with a personalised itinerary.</p>
+
+          <form id="booking-form" novalidate>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label for="fname">First Name *</label>
+                <input type="text" id="fname" name="fname" required placeholder="John" />
+                <p class="error">Please enter your first name.</p>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name *</label>
+                <input type="text" id="lname" name="lname" required placeholder="Doe" />
+                <p class="error">Please enter your last name.</p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="john@example.com" />
+              <p class="error">Please enter a valid email address.</p>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+1 234 567 8900" />
+              <p class="error">Please enter a valid phone number.</p>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label for="arrival">Arrival Date *</label>
+                <input type="date" id="arrival" name="arrival" required />
+                <p class="error">Please select an arrival date.</p>
+              </div>
+              <div class="form-group">
+                <label for="departure">Departure Date *</label>
+                <input type="date" id="departure" name="departure" required />
+                <p class="error">Please select a departure date.</p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="package">Interested Package *</label>
+              <select id="package" name="package" required>
+                <option value="">-- Select a package --</option>
+                <option>Kigali Explorer (3 days — $299)</option>
+                <option>Akagera Safari (4 days — $649)</option>
+                <option>Gorilla Premier (5 days — $2,499)</option>
+                <option>Nyungwe Forest Retreat (5 days — $849)</option>
+                <option>Rwanda Grand Tour (10 days — $3,799)</option>
+                <option>Rwanda Romance Honeymoon (8 days — $4,299)</option>
+                <option>Custom / Other (please describe below)</option>
+              </select>
+              <p class="error">Please select a package.</p>
+            </div>
+
+            <div class="form-group">
+              <label for="guests">Number of Guests *</label>
+              <select id="guests" name="guests" required>
+                <option value="">-- Select --</option>
+                <option>1 (Solo traveller)</option>
+                <option>2 (Couple)</option>
+                <option>3–5 (Small group)</option>
+                <option>6–10 (Group)</option>
+                <option>10+ (Large group — contact us)</option>
+              </select>
+              <p class="error">Please select number of guests.</p>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Special Requests / Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about any special requests, dietary needs, or questions..."></textarea>
+            </div>
+
+            <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;">
+              <input type="checkbox" id="consent" name="consent" required style="margin-top:3px;width:auto;accent-color:var(--green-mid);" />
+              <label for="consent" style="font-size:0.85rem;color:var(--text-mid);font-weight:400;text-transform:none;letter-spacing:0;">
+                I agree to be contacted by Visit Rwanda Pro about my booking enquiry. I have read the <a href="#" style="color:var(--green-mid);">privacy policy</a>.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-green" style="width:100%;justify-content:center;font-size:1rem;padding:15px;">
+              <i class="fa fa-paper-plane"></i> Send Booking Request
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESPONSE TIME STRIP -->
+<section class="section-sm" style="background:var(--green-dark);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center;max-width:800px;margin:0 auto;">
+      <div class="fade-in">
+        <div style="font-size:2rem;margin-bottom:8px;">⚡</div>
+        <strong style="color:white;display:block;font-family:'Playfair Display',serif;">24h Response</strong>
+        <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;margin-top:4px;">We reply to all enquiries within 24 hours</p>
+      </div>
+      <div class="fade-in" style="transition-delay:0.1s;">
+        <div style="font-size:2rem;margin-bottom:8px;">🎯</div>
+        <strong style="color:white;display:block;font-family:'Playfair Display',serif;">Free Consultation</strong>
+        <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;margin-top:4px;">Personalised itinerary planning at no cost</p>
+      </div>
+      <div class="fade-in" style="transition-delay:0.2s;">
+        <div style="font-size:2rem;margin-bottom:8px;">🔒</div>
+        <strong style="color:white;display:block;font-family:'Playfair Display',serif;">Secure Booking</strong>
+        <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;margin-top:4px;">Safe, encrypted payment processing</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <p>Your premium gateway to Rwanda's extraordinary landscapes, wildlife, and culture.</p></div>
+    <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Packages</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><div style="font-size:0.88rem;line-height:2;">
+      <p><i class="fa fa-map-marker-alt" style="color:var(--gold);width:20px;"></i> KG 7 Ave, Kigali, Rwanda</p>
+      <p><i class="fa fa-phone" style="color:var(--gold);width:20px;"></i> +250 788 000 000</p>
+      <p><i class="fa fa-envelope" style="color:var(--gold);width:20px;"></i> info@visitrwandapro.rw</p></div></div>
+    <div class="footer-col"><h4>Follow Us</h4><div class="social-links">
+      <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-whatsapp"></i></a></div></div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2025 <span>Visit Rwanda Pro</span>. All rights reserved.</p></div>
+</footer>
+
+<button id="back-to-top">↑</button>
+<div id="notification" class="notification" role="alert"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
